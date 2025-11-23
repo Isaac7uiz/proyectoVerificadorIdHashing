@@ -1,0 +1,29 @@
+0-8065-0959-7 ()
+
+1-2345-6789-X (El residuo es 10)
+
+0-0000-0000-0 (Suma 0, residuo 0)
+
+1-1111-1111-1 (Suma 45, residuo 1)
+
+5-5555-5555-5 (Suma 225, residuo 5)
+
+9-9999-9999-9 (Suma 405, residuo 9)
+
+1-0000-0000-1 (Prueba de posición 1)
+
+0-1000-0000-2 (Prueba de posición 2)
+
+0-0100-0000-3 (Prueba de posición 3)
+
+0-0010-0000-4 (Prueba de posición 4)
+
+0-0001-0000-5 (Prueba de posición 5)
+
+2-1000-0000-2 (Suma 2, residuo 2)
+
+0-0200-0000-6 (Suma 6, residuo 6)
+
+0-7475-3269-9 (Harry Potter y la Piedra Filosofal)
+
+0-618-00221-9 (El hobbit (de J.R.R. Tolkien))
